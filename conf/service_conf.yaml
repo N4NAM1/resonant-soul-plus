@@ -1,0 +1,8 @@
+llm:
+  model_type: 'Qwen/Qwen3-8B'
+  model_url: 'https://api.siliconflow.cn/v1'
+  api_key: 'PLEASE_SET_YOUR_ENCRYPTED_API_KEY'
+admin:
+  username: 'admin'
+  password: 'PLEASE_CHANGE_ME'
+  name_nick: '系统管理员'
