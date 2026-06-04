@@ -217,4 +217,4 @@ python -m pytest -q
 
 ## 致谢
 
-本项目基于 Datawhale ResonantSoul 项目进行学习和实践开发，感谢原项目提供基础结构与参考资源。
+本项目基于 Datawhale ResonantSoul 项目(https://github.com/datawhalechina/resonant-soul) 进行学习和实践开发，感谢原项目提供基础结构与参考资源。
